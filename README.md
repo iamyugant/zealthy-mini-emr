@@ -4,14 +4,12 @@ A database-backed full-stack application built for the Zealthy engineering exerc
 
 ## Live Demo
 
-<!-- LIVE_URL_PLACEHOLDER -->
-
-**Live URL:** _TBD — deployment pending_
+**Live URL:** https://zealthy-mini-emr-production.up.railway.app
 
 | Surface | Path | Sign-in |
 | --- | --- | --- |
-| Mini-EMR (provider) | `/admin` | No sign-in required |
-| Patient portal | `/` | Seeded credentials below |
+| Mini-EMR (provider) | [`/admin`](https://zealthy-mini-emr-production.up.railway.app/admin) | No sign-in required |
+| Patient portal | [`/`](https://zealthy-mini-emr-production.up.railway.app/) | Seeded credentials below |
 
 Seeded demo patients (both share the same password):
 
